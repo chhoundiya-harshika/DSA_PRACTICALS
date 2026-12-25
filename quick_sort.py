@@ -19,3 +19,4 @@ arr = [int(x) for x in user_input.split()]
 print("Original array:", arr)
 quick_sort(arr,0,len(arr)-1)
 print("sorted array element:",arr)
+
